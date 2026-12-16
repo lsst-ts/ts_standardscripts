@@ -8,6 +8,15 @@ Version History
 
 .. towncrier release notes start
 
+2.3.3 (2026-12-16)
+==================
+
+Bug Fixes
+---------
+
+- In ``wait_for_sun_elevation.py``, fix missing schema bug by using direct import in executable. (`SSW-3359 <https://rubinobs.atlassian.net//browse/SSW-3359>`_)
+
+
 v2.3.2 (2026-11-20)
 ===================
 
