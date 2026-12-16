@@ -22,7 +22,7 @@
 
 import asyncio
 
-from lsst.ts.standardscripts import WaitForSunElevation
+from lsst.ts.standardscripts.wait_for_sun_elevation import WaitForSunElevation
 
 if __name__ == "__main__":
     asyncio.run(WaitForSunElevation.amain())
