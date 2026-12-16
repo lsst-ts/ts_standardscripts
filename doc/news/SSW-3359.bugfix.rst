@@ -1,0 +1,1 @@
+In ``wait_for_sun_elevation.py``, fix missing schema bug by using direct import in executable.
